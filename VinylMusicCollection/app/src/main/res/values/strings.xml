@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VINYL — Music Collection</string>
+
+    <!-- Main screen -->
+    <string name="screen_title">Моя музыка</string>
+    <string name="main_brand_label">VINYL / 01</string>
+    <string name="main_collection_count">%1$d альбомов · личная коллекция</string>
+    <string name="main_music_content_description">Музыка</string>
+    <string name="main_albums_label">АЛЬБОМЫ</string>
+    <string name="sort_button">Сортировать</string>
+
+    <!-- Sorting -->
+    <string name="sort_title">Упорядочить музыку</string>
+    <string name="sort_subtitle">Выбери, как показывать альбомы</string>
+    <string name="sort_alpha">По названию</string>
+    <string name="sort_id">По номеру коллекции</string>
+    <string name="sort_date">Сначала новые</string>
+    <string name="sort_alpha_description">От А до Я</string>
+    <string name="sort_id_description">От первого добавленного</string>
+    <string name="sort_date_description">От последнего релиза</string>
+
+    <!-- Album item -->
+    <string name="album_release_date">РЕЛИЗ  ·  %1$s</string>
+    <string name="album_number">#%1$02d</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_brand_label">VINYL  /  WELCOME</string>
+    <string name="onboarding_slide_label">onboarding_slide</string>
+    <string name="onboarding_title_1">Музыка — это история</string>
+    <string name="onboarding_title_2">Собери любимое</string>
+    <string name="onboarding_title_3">Каждый альбом особенный</string>
+    <string name="onboarding_title_4">Наводи свой порядок</string>
+    <string name="onboarding_title_5">Твоя коллекция готова</string>
+    <string name="onboarding_description_1">Создай личное пространство для альбомов, которые хочется переслушивать.</string>
+    <string name="onboarding_description_2">Храни рядом релизы любимых исполнителей и открывай музыку заново.</string>
+    <string name="onboarding_description_3">У каждого альбома есть своё место, дата и номер в твоей коллекции.</string>
+    <string name="onboarding_description_4">Меняй порядок альбомов одним касанием — по названию, номеру или дате.</string>
+    <string name="onboarding_description_5">Добро пожаловать в VINYL. Самое время наполнить коллекцию музыкой.</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_finish">Начать слушать</string>
+    <string name="onboarding_artwork_1">A SIDE / B SIDE</string>
+    <string name="onboarding_artwork_2">YOUR RECORDS</string>
+    <string name="onboarding_artwork_3">PLAY IT AGAIN</string>
+    <string name="onboarding_artwork_4">SORT YOUR WAY</string>
+    <string name="onboarding_artwork_5">VINYL CLUB</string>
+</resources>
